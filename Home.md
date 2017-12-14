@@ -8,11 +8,11 @@
 
 Пример:
 {
-    "error_code": 2,
+    "error_code": 1,
     "error_message": "Ошибка добавления пользователя.",
     "errors": {
-        "db_username_errors": [
-            "Name testuser4 is already taken."
+        "username_errors": [
+            "Такое имя пользователя уже существует."
         ]
     }
 }
@@ -22,16 +22,14 @@
 * password_errors
 * confirmpassword_errors
 * email_errors
-* DB_username_errors
-* DB_email_errors
 * DB_errors
 
-В ответе DB_email_errors и DB_errors возвращается обработанное исключение DbUpdateException.
+В ответе DB_errors возвращается обработанное исключение DbUpdateException.
 {
     "error_code": 2,
     "error_message": "Ошибка добавления пользователя.",
     "errors": {
-        "db_email_errors": [
+        "db_errors": [
             "2601: Cannot insert duplicate key row in object 'dbo.AspNetUsers' with unique index 'IX_Email'. The duplicate key value is (1@mail.com).\r\nThe statement has been terminated."
         ]
     }
