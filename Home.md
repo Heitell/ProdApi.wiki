@@ -1,29 +1,30 @@
 # Регистрация пользователя
 POST api/Account/register
 
-Структура тела запроса: {"UserName": <какой-то логин>, "Password": <Какой-то пароль>, "confirmPassword": <Подтверждение пароля>, "email": <Мыло>}
+Структура тела запроса: 
+`{"UserName": <какой-то логин>, "Password": <Какой-то пароль>, "confirmPassword": <Подтверждение пароля>, "email": <Мыло>}`
 
 Пример:
-{
-   "UserName": "user_name",
-   "Password": "qwerty",
-   "confirmPassword": "qwert",
-   "email": "mail@mail.ru"
-}
+`{`
+   `"UserName": "user_name",`
+   `"Password": "qwerty",`
+   `"confirmPassword": "qwert",`
+   `"email": "mail@mail.ru"`
+`}`
 
 Пример ответа:
-{
-   "error_code":1,
-   "error_message":"Ошибка при проверке полей формы.",
-   "errors":{
-      "confirmpassword_errors":[
-         "Пароли не совпадают."
-      ],
-      "username_errors":[
-         "Имя пользователя должно состоять хотябы из 6-ти символов."
-      ]
-   }
-}
+`{`
+   `"error_code":1,`
+   `"error_message":"Ошибка при проверке полей формы.",`
+   `"errors":{`
+      `"confirmpassword_errors":[`
+         `"Пароли не совпадают."`
+      `],`
+      `"username_errors":[`
+         `"Имя пользователя должно состоять хотябы из 6-ти символов."`
+      `]`
+   `}`
+`}`
 
 **Возможные коды ответа верхнего уровня: **
 0 - запрос выполнен успешно 
