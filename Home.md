@@ -2,7 +2,13 @@
 POST api/Account/register
 
 Структура тела запроса: 
-`{"UserName": <какой-то логин>, "Password": <Какой-то пароль>, "confirmPassword": <Подтверждение пароля>, "email": <Мыло>}`
+`{
+"UserName": <какой-то логин>, 
+"Password": <Какой-то пароль>, 
+"confirmPassword": <Подтверждение пароля>, 
+"email": <Мыло>}`
+
+
 
 Пример:
 `{`
